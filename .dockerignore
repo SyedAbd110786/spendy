@@ -1,0 +1,12 @@
+# Keep build contexts small; never ship build output into the image context.
+backend/target/
+backend/src/main/resources/static/
+backend/data/
+backend/logs/
+frontend/node_modules/
+frontend/dist/
+**/.git
+**/.idea
+**/.vscode
+**/*.log
+**/data/

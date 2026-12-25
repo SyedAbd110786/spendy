@@ -1,0 +1,25 @@
+# Java
+backend/target/
+*.class
+
+# Node
+frontend/node_modules/
+frontend/dist/
+
+# Embedded runtime data (never commit)
+data/
+backend/data/
+backend/src/main/resources/static/
+
+# Environment / secrets
+.env
+*.env
+
+# IDE / OS
+.idea/
+.vscode/
+*.iml
+.DS_Store
+
+# Logs
+*.log

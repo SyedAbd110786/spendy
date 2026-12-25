@@ -1,0 +1,14 @@
+spring:
+  datasource:
+    url: ${DATABASE_URL_TEST:jdbc:postgresql://localhost:5433/spendy_test}
+    username: ${DB_USERNAME_TEST:spendy}
+    password: ${DB_PASSWORD_TEST:spendy}
+  jpa:
+    hibernate:
+      ddl-auto: validate
+    open-in-view: false
+  flyway:
+    clean-disabled: false
+app:
+  jwt-secret: test-secret-0123456789abcdef0123456789abcdef
+  seed-demo-data: false

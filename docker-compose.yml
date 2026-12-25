@@ -1,0 +1,19 @@
+services:
+  db:
+    image: postgres:16-alpine
+    container_name: spendy-db
+    environment:
+      POSTGRES_USER: spendy
+      POSTGRES_PASSWORD: spendy
+      POSTGRES_DB: spendy_dev
+    ports:
+      - "5433:5432"
+    volumes:
+      - spendy-pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U spendy -d spendy_dev"]
+      interval: 5s
+      timeout: 3s
+      retries: 10
+volumes:
+  spendy-pgdata:

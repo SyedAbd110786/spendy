@@ -1,0 +1,17 @@
+spring:
+  datasource:
+    url: ${DATABASE_URL:jdbc:postgresql://localhost:5433/spendy_dev}
+    username: ${DB_USERNAME:spendy}
+    password: ${DB_PASSWORD:spendy}
+  jpa:
+    hibernate:
+      ddl-auto: validate
+    open-in-view: false
+  flyway:
+    enabled: true
+app:
+  jwt-secret: ${JWT_SECRET:dev-only-secret-change-me-0123456789abcdef0123456789abcdef}
+  seed-demo-data: ${SEED_DEMO_DATA:true}
+logging:
+  level:
+    com.spendy: INFO

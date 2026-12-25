@@ -1,0 +1,1 @@
+{"status":422,"code":"DOMAIN_RULE","message":"Please check the highlighted fields","fieldErrors":{"email":"That email is already registered"}}

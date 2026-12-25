@@ -1,0 +1,17 @@
+spring:
+  datasource:
+    url: ${DATABASE_URL}
+    username: ${DB_USERNAME}
+    password: ${DB_PASSWORD}
+  jpa:
+    hibernate:
+      ddl-auto: validate
+    open-in-view: false
+server:
+  # Behind the Render/Neon reverse proxies: honor X-Forwarded-Proto so secure
+  # cookies and client IPs resolve correctly.
+  forward-headers-strategy: native
+app:
+  jwt-secret: ${JWT_SECRET:}
+  cors-origins: ${DEV_ALLOWED_ORIGINS:}
+  seed-demo-data: false

@@ -1,0 +1,20 @@
+# Render Blueprint for SPENDY: one free Docker web service (frontend embedded
+# in the Spring Boot jar) talking to a Neon PostgreSQL database.
+# Deploy: push this repo to GitHub, then New > Blueprint on render.com —
+# you only paste your three Neon values; JWT_SECRET is generated for you.
+services:
+  - type: web
+    name: spendy
+    runtime: docker
+    plan: free
+    healthCheckPath: /api/health
+    autoDeploy: true
+    envVars:
+      - key: DATABASE_URL
+        sync: false
+      - key: DB_USERNAME
+        sync: false
+      - key: DB_PASSWORD
+        sync: false
+      - key: JWT_SECRET
+        generateValue: true
